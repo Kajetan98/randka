@@ -21,3 +21,6 @@ czas_pl,etap,odpowiedz,miejsce,godzina_spotkania,proby_nie,wizyta,czas_utc,id
 2026-11-23 22:47:11,wybrano_miejsce,tak,Kino,,6,mwtsqed6nyeljb,2026-11-23T21:47:11.743Z,cb46733301796991
 2026-11-23 22:47:23,wpisano_godzine,tak,Kino,21:37,6,mwtsqed6nyeljb,2026-11-23T21:47:23.579Z,48a8c327d071f7a2
 2026-12-15 23:29:15,otwarcie,,,,0,mxp9wpqux5wttd,2026-12-15T22:29:15.787Z,afa674e38136dc9d
+2026-12-16 20:14:03,otwarcie,,,,1,mxqie4ieqg67vf,2026-12-16T19:14:03.295Z,40c07b86fbe82d88
+2026-12-16 20:14:26,kliknieto_tak,tak,,,20,mxqie4ieqg67vf,2026-12-16T19:14:26.062Z,e3cf31de0a6e4009
+2026-12-16 20:14:31,wybrano_miejsce,tak,Kino,,20,mxqie4ieqg67vf,2026-12-16T19:14:31.958Z,54fd52397e5f7c78
